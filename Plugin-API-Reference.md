@@ -15,5 +15,5 @@ Known Hooks:
 
 - filter.acount (Actually for accounts)
 
-' function filterAcount(\RainLoop\Model\Account $oAccount) {} `
+` function filterAcount(\RainLoop\Model\Account $oAccount) {} `
 
