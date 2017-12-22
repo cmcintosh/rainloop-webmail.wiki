@@ -17,3 +17,8 @@ Known Hooks:
 
 ` function filterAcount(\RainLoop\Model\Account $oAccount) {} `
 
+- **filter.login-credentials.step-1**
+
+` function filterLoginCredentialsStep1(string &$sEmail, string &$sPassword) { } `
+
+
