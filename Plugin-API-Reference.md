@@ -13,4 +13,7 @@ Known Hooks:
 
 `function filterFabrica(string $sName, array &$mResult, \RainLoop\Model\Account $oAccount) {}`
 
-- 
+- filter.acount (Actually for accounts)
+
+' function filterAcount(\RainLoop\Model\Account $oAccount) {} `
+
