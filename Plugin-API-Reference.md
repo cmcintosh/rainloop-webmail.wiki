@@ -4,13 +4,13 @@ If you are developing a plugin that allows others to interact with it you can do
 First, your plugin should have access to the Plugins Manager, you can see how this is done in the Actions class below:
 
 `
-public function Plugins() {
-  if (null === $this->oPlugins) {
-    $this->oPlugins = new \RainLoop\Plugins\Manager($this);
-    $this->oPlugins->SetLogger($this->Logger());
-  }
-  return $this->oPlugins;
-}
+` public function Plugins() {
+`  if (null === $this->oPlugins) {
+`    $this->oPlugins = new \RainLoop\Plugins\Manager($this);
+`    $this->oPlugins->SetLogger($this->Logger());
+`  }
+`  return $this->oPlugins;
+` }
 `
 
 Secondly, when you wish to call the hook you would use the following:
