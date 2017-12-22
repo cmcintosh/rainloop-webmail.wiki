@@ -1,3 +1,25 @@
+Defining a New hook:
+If you are developing a plugin that allows others to interact with it you can do a couple of things to get started.
+
+First, your plugin should have access to the Plugins Manager, you can see how this is done in the Actions class below:
+`
+public function Plugins()
+	{
+		if (null === $this->oPlugins)
+		{
+			$this->oPlugins = new \RainLoop\Plugins\Manager($this);
+			$this->oPlugins->SetLogger($this->Logger());
+		}
+
+		return $this->oPlugins;
+	}
+`
+
+Secondly, when you wish to call the hook you would use the following:
+`
+  $this->Plugins()->RunHook($hookName, array $hookParameters);
+`
+
 Known Hooks:
 
 - **filter.application-config**  
