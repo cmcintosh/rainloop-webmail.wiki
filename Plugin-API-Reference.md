@@ -141,3 +141,12 @@ Known Hooks:
 
 - **main.default-response**
 `function mainDefaultResponse($sActionName, &$aResponseItem) { }`
+
+- **main.default-response-error-data**
+`function mainDefaultResponseErrorData($sActionName, &$iErrorCode, &$sErrorMessage) { }`
+
+- **filter.action-params**
+`function filterActionParams($sMethodName, &$aCurrentActionParams) { }`
+
+- **filter.response-object**
+`function filterResponseObject($sClassName, $mResult) { }`
